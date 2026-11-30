@@ -6,8 +6,9 @@
 - _No Forced Arbitration for Child Sexual Exploitation and Cyber Injuries Act/Ending Forced Arbitration of Children Online Act_ - Bypasses forced arbitration, whenever an alleged "child safety issue" occurs.
 - _Stop CSAM Act_ - Forces companies to work with NCMEC, along with a yearly "report", on how they are "protecting children", along with the possibility to require unencrypted messaging.
 - _Federal ASAA_ - Requires ID verification on app stores in order to download an app.
-##### _Along with many other Internet bills that censor us/invade our privacy online (or offline), under the guise of "protecting the children"/"general safety". Once we lose our Internet freedoms, we will most likely never get them back!!!_
-##### _While you are at it: Tell them to keep section 230A of the CDA, or otherwise User Generated Content websites like YouTube, Rumble, Odysee, and GitHub to name a few, will lose their protections against frivolous lawsuits, and will most likely over-censor content because of it!_
+###### These are the cliff notes version of the bills. Make sure to research the bills for more info!
+### _Along with many other Internet/computer bills that censor us/invade our privacy online (or offline), under the guise of "protecting the children" and/or "general safety". Once we lose our Internet freedoms, we will most likely never get them back, or it'll take forever to get them back!!!_
+#### _While you are at it: Tell them to keep section 230A of the CDA, or otherwise User Generated Content websites like YouTube, Rumble, Odysee, and GitHub to name a few, will lose their protections against frivolous lawsuits, and will most likely over-censor content because of it!_
 ##### _If you live outside the US, or your in a state from the US, research your ID/"Age" verification/Internet bills, (you might have to use the term "age verification", so your search engine knows what you are talking about) and contact your politicians/reps to vote against/repeal these bills!_
 ##### Find your representative(s) (For US): https://www.house.gov/representatives/find-your-representative
 
