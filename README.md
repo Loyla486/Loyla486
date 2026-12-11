@@ -1,5 +1,6 @@
 ### **If you live in the EU, let EU parliament know that you do not approve of the EU Kids Act!**
 ### **If you are reading this and live in the USA, tell your reps, mainly by physical mail, to say "no" to:**
+- _TRACE Act (H.R.11301)_ - Forces US coding platforms like GitHub to require ID to download/upload open-source AI Models, under the guise of "cyber security".
 - _Parents Decide Act_ - Force OSes to have ID verification, including calculator OSes, and Linux.
 - _TRUMP AMERICA AI ACT_ - Removes (some?) section 230A Protections, and has elements of KOSA.
 - _KIDS Act (H.R. 7757)_ - Combines KOSA and SCREEN Act, along with some other bills.
